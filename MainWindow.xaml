@@ -8,7 +8,6 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
-            <Label Content="Hi Kola!" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24"/>
             <Label Content="Hello, World!" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24"/>
         </StackPanel>
     </Grid>
